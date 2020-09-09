@@ -1,1 +1,1 @@
-Testing Trash Wiki
+# Testing Trash Wiki
